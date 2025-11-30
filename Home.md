@@ -7,9 +7,9 @@ Sebuah game platformer vertikal dimana player (pocong) dikejar oleh pos para bap
 
 ## 💡 Quick Links Wiki
 
-- [**Map generation**](map_setup.md)
-- [**Player controller**](character_setup.md)
-- [**Game system**](game_systems.md)
+- [**Map generation**](https://github.com/star-scripter/pochase-beta/wiki/Development-Wiki:-Map-Generation)
+- [**Player controller**](https://github.com/star-scripter/pochase-beta/wiki/Development-Wiki:-Character-Setup)
+- [**Game system**](https://github.com/star-scripter/pochase-beta/wiki/Development-Wiki:-Game-Systems)
 
 
 
