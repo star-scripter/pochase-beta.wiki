@@ -24,4 +24,4 @@ The satpam moves in both the x-axis and y-axis.
   3. Forces the satpam to move back/retreat
 - Visuals: Player turns gold color and semitransparent, and blinks when the power is running out.
 
-[< Back to main](main.md)
+[< Back to main](https://github.com/star-scripter/pochase-beta/wiki)
