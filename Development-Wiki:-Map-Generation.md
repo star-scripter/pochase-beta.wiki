@@ -44,4 +44,4 @@ Two types of obstacle generation:
 - Max Speed: Capped at **800** pixels/second
 - During boost: **x2** from original speed
 
-[< Back to main](main.md)
+[< Back to main](https://github.com/star-scripter/pochase-beta/wiki)
